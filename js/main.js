@@ -1,3 +1,10 @@
+// Inject favicon across all pages.
+const favicon = document.createElement("link");
+favicon.rel = "icon";
+favicon.type = "image/jpeg";
+favicon.href = "assets/images/LOGO.jpg";
+document.head.appendChild(favicon);
+
 // Shared header and footer for all five pages.
 const header = document.getElementById("site-header");
 const footer = document.getElementById("site-footer");
@@ -14,7 +21,10 @@ if (header) {
   header.innerHTML = `
     <nav class="navbar navbar-expand-lg sticky-top">
       <div class="container">
-        <a class="navbar-brand" href="index.html">MY OWN DECOR<span class="brand-mark">.</span></a>
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/images/LOGO.jpg" alt="My Own Decor" class="site-logo">
+          <span>MY OWN DECOR</span>
+        </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -42,7 +52,7 @@ if (footer) {
           </div>
           <div class="col-6 col-lg-4 footer-col">
             <div class="footer-heading">START A CONVERSATION</div>
-            <div class="footer-links"><a href="mailto:hello@myowndecor.example">hello@myowndecor.example</a><a href="contact.html">Request a consultation ↗</a></div>
+            <div class="footer-links"><a href="mailto:info@myowndecor.ae">info@myowndecor.ae</a><a href="contact.html">Request a consultation ↗</a></div>
           </div>
         </div>
         <div class="footer-bottom d-flex flex-wrap justify-content-between gap-2"><span>© <span id="year"></span> My Own Decor. All rights reserved.</span><span>Designed with intention.</span></div>
@@ -74,6 +84,6 @@ if (contactForm) {
       `Name: ${data.get("name")}\nEmail: ${data.get("email")}\nPhone: ${data.get("phone") || "Not provided"}\nService: ${data.get("service")}\n\nProject details:\n${data.get("message")}`
     );
     // Replace this address with the business owner's real email.
-    window.location.href = `mailto:hello@myowndecor.example?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:info@myowndecor.ae?subject=${subject}&body=${body}`;
   });
 }
