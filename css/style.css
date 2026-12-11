@@ -36,13 +36,20 @@ body {
 
 .navbar {
     background: rgba(251, 250, 247, .97);
-    padding: 18px 0;
+    /* padding: 18px 0; */
     border-bottom: 1px solid rgba(38, 39, 34, .08);
 }
 
-.navbar .container {
+/* .navbar .container {
     display: flex;
     align-items: center;
+} */
+
+.navbar .container-fluid {
+    display: flex;
+    align-items: center;
+    padding-left: 1%;
+    padding-right: 1%;
 }
 
 .navbar-brand {
@@ -65,8 +72,8 @@ body {
 }
 
 .site-logo {
-    width: 65px;
-    height: 65px;
+    width: 100px;
+    height: 100px;
     object-fit: contain;
     display: block;
 }
@@ -74,6 +81,7 @@ body {
 .navbar-brand span {
     white-space: nowrap;
     text-align: left;
+    font-size: 30;
 }
 
 .brand-mark {

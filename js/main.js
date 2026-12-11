@@ -19,10 +19,11 @@ if (header) {
     ["contact.html", "Contact"]
   ];
   header.innerHTML = `
-    <nav class="navbar navbar-expand-lg sticky-top">
+    <nav class="navbar navbar-expand-lg sticky-top">    
+    <div class="container-fluid">
       <div class="container">
         <a class="navbar-brand" href="index.html">
-          <img src="assets/images/LOGO.jpg" alt="My Own Decor" class="site-logo">
+          <img src="assets/images/LOGO_MOD.jpg" alt="My Own Decor" class="site-logo">
           <span>MY OWN DECOR</span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -34,6 +35,7 @@ if (header) {
           </ul>
         </div>
       </div>
+      </div>
     </nav>`;
 }
 
@@ -44,7 +46,7 @@ if (footer) {
         <div class="row g-4">
           <div class="col-lg-5 footer-col">
             <a class="footer-brand" href="index.html">MY OWN DECOR.</a>
-            <p class="mt-3 mb-0">Thoughtful spaces, beautifully made.<br>Interior design studio · Kerala, India</p>
+            <p class="mt-3 mb-0">Thoughtful spaces, beautifully made.<br>Interior design studio · Khaleefa Street, Al-Ain</p>
           </div>
           <div class="col-6 col-lg-3 footer-col">
             <div class="footer-heading">EXPLORE</div>
